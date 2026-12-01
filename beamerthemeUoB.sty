@@ -177,7 +177,12 @@
 
 % Top level items in itemize
 \setbeamertemplate{itemize item}{\tikz\pic{bullet};}
-\setbeamertemplate{itemize subitem}{\tikz\node[draw, fill, isosceles triangle, isosceles triangle apex angle = 50, inner sep = 0pt, outer sep = 0pt, minimum size = 1ex] {};}
+\setbeamertemplate{itemize subitem}{\tikz\node[fill, isosceles triangle, isosceles triangle apex angle = 50, inner sep = 0pt, outer sep = 0pt, minimum size = 1ex] {};}
+
+% set first level item flush to the left margin.
+% from https://tex.stackexchange.com/a/297998/12332
+\settowidth{\leftmargini}{\usebeamertemplate{itemize item}}
+\addtolength{\leftmargini}{\labelsep}
 
 % Remove the navigation bar
 \setbeamertemplate{navigation symbols}{}
